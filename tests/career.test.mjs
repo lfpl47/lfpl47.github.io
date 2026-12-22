@@ -7,7 +7,7 @@ const d = (s) => new Date(`${s}T00:00:00Z`);
 const roles = [
   ["stefanini-latam", "Stefanini Latam", "Data Engineer", "2024-12-01"],
   ["adl-digital-lab", "ADL Digital Lab", "Data Engineer", "2024-04-22", "2024-12-01"],
-  ["avvale", "Avvale", "Specialized Consultant — Cloud Data Engineering (Contract)", "2023-09-27", "2024-03-01"],
+  ["avvale", "Avvale", "Specialized Consultant — Cloud Data Engineering (Contract)", "2023-09-28", "2023-12-04"],
   ["havas-media-group", "Havas Media Group", "Data Engineer - Developer", "2022-03-07", "2023-08-25"],
   ["konecta", "Konecta", "Data Analyst and Digital Strategy", "2021-09-16", "2022-03-04"],
   ["teleperformance", "Teleperformance", "Data Analyst / Jr. WFM Analyst", "2020-08-03", "2021-06-29"],

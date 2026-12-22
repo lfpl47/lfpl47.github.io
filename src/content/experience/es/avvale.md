@@ -1,8 +1,8 @@
 ---
 company: "Avvale"
 role: "Consultor Especializado — Ingeniería de Datos en la nube (Prestación de servicios)"
-start: "2023-09-27"
-end: "2024-03-01"
+start: "2023-09-28"
+end: "2023-12-04"
 summary: "Contrato de consultoría enfocado en pipelines de datos y arquitectura event-driven en AWS, con operación vía IaC."
 stack:
   cloud: ["AWS", "Azure"]
